@@ -61,7 +61,7 @@
   {"course":"S","event":"100 Breast","date":"2026-11-14","competition":"Arena League - Round 2","venue":"Hatfield","time":"1:35.92","splits":[44.48,51.44]},
   {"course":"S","event":"50 Back","date":"2026-11-15","competition":"BCSC County Qualifier & Development Meet 2","venue":"Hendon","time":"0:35.67","splits":[]},
   {"course":"S","event":"50 Free","date":"2026-11-15","competition":"BCSC County Qualifier & Development Meet 2","venue":"Hendon","time":"0:32.62","splits":[]},
-  {"course":"S","event":"100 Back","date":"2026-11-28","competition":"BHSC Christmas Cracker 2026","venue":"Hendon","time":"1:17.11","splits":[0:36.95,0:40.16]},
-  {"course":"S","event":"200 IM","date":"2026-11-28","competition":"BHSC Christmas Cracker 2026","venue":"Hendon","time":"2:51.42","splits":[0:39.20,0:42.85,0:52.32,0:37.05]},
+  {"course":"S","event":"100 Back","date":"2026-11-28","competition":"BHSC Christmas Cracker 2026","venue":"Hendon","time":"1:17.11","splits":[36.95,40.16]},
+  {"course":"S","event":"200 IM","date":"2026-11-28","competition":"BHSC Christmas Cracker 2026","venue":"Hendon","time":"2:51.42","splits":[39.20,42.85,52.32,37.05]},
   {"course":"S","event":"100 Back","date":"2026-12-05","competition":"Arena League - Round 3","venue":"Hatfield","time":"1:16.88","splits":[]}
 ]
